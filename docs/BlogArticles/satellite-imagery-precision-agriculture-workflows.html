@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>From Satellite Imagery to Action: The Workflow Gap in Precision Agriculture | Dotmote Labs</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description"
+        content="A perspective on the workflow gap between satellite imagery research and practical precision agriculture, and how SWEEP can help bridge it.">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../design/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../design/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../design/favicon/favicon-16x16.png">
+    <link rel="manifest" href="../design/favicon/site.webmanifest">
+    <link rel="mask-icon" href="../design/favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#00aba9">
+    <meta name="theme-color" content="#ffffff">
+
+    <link href="//fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/vendor/font-awesome/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="../assets/vendor/animate.css/animate.min.css">
+    <link rel="stylesheet" href="../assets/vendor/hs-megamenu/src/hs.megamenu.css">
+    <link rel="stylesheet" href="../assets/css/theme.min1.css">
+
+    <script type="module" src="../assets/js/custom/TopNav.js"></script>
+    <script type="module" src="../assets/js/custom/FooterNav.js"></script>
+</head>
+
+<body>
+    <top-nav></top-nav>
+
+    <main id="content" role="main">
+        <div class="container space-2">
+            <div class="w-lg-80 text-center mx-lg-auto">
+                <a href="../blog.html" style="text-decoration:underline; text-decoration-color: black">
+                    <p>Back to all articles</p>
+                </a>
+            </div>
+            <div class="container space-1"></div>
+
+            <div class="w-lg-60 mx-lg-auto">
+                <h1 class="h2 font-weight-medium">From Satellite Imagery to Action: The Workflow Gap in Precision Agriculture</h1>
+
+                <div class="border-top border-bottom py-4 mb-5">
+                    <div class="row align-items-md-center">
+                        <div class="col-md-7 mb-5 mb-md-0">
+                            <div class="media align-items-center">
+                                <div class="u-avatar">
+                                    <img class="img-fluid rounded-circle" src="../assets/img/AboutUs/aji.jpeg"
+                                        alt="Aji John">
+                                </div>
+                                <div class="media-body font-size-1 ml-3">
+                                    <span class="h6 font-weight-medium">Aji John</span>
+                                    <span class="d-block text-muted">November 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <div class="d-md-flex justify-content-md-end align-items-md-center">
+                                <h2 class="text-secondary font-size-1 font-weight-medium text-uppercase mb-0">Share:</h2>
+                                <a class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded-circle ml-2"
+                                    href="https://www.facebook.com/share.php?u=https://dotmotelabs.com/BlogArticles/satellite-imagery-precision-agriculture-workflows.html"
+                                    target="_blank" rel="noopener" aria-label="Share on Facebook">
+                                    <span class="fab fa-facebook-f btn-icon__inner"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="lead">We have more ways than ever to observe agriculture from space. What remains
+                    surprisingly difficult is turning those observations into an answer a grower can use, at the
+                    right time, again and again.</p>
+
+                <p>Satellite imagery and precision agriculture have grown up together. Researchers have shown how
+                    spectral measurements can reveal differences in vegetation, track seasonal change, and support
+                    estimates of water use and crop condition. Public missions and commercial constellations make
+                    repeated observations available across landscapes. Precision agriculture promises to connect
+                    that information to decisions within individual fields and blocks.</p>
+                <p>Yet a compelling paper, a beautiful map, and an operational decision tool are not the same thing.
+                    In our experience at Dotmote Labs, the missing piece is often not another index or another model.
+                    It is the workflow that gets from observation to trustworthy action.</p>
+
+                <h2 class="h4 mt-5">Two landscapes, one gap</h2>
+                <p>Earth observation excels at coverage and context: it can show how a place changes across space
+                    and through time. Precision agriculture starts from a different question: where should someone
+                    look, what should they measure, and what decision is worth considering today? A research result
+                    may establish that a signal is useful under specified conditions; a grower needs to know whether
+                    that signal is useful for this crop, this block, and this season.</p>
+                <p>The distance between those questions is full of practical work. Imagery must be found, screened
+                    for clouds and other quality problems, aligned with field boundaries, and prepared consistently
+                    over time. Spatial resolution may mix vines with bare soil or cover crops. Observations arrive
+                    on a satellite's schedule, not necessarily when a decision is due. Weather, soils, irrigation
+                    history, and measurements on the ground all affect interpretation.</p>
+                <p>A vegetation index is a signal, not a diagnosis. A difference in greenness can point to a place
+                    worth investigating, but it does not by itself identify water stress, prescribe an irrigation
+                    amount, or explain a change in yield. Moving from a map to a decision requires context and
+                    feedback from the people who know the land.</p>
+
+                <h2 class="h4 mt-5">The workflow is the product</h2>
+                <p>We think of an operational workflow as a chain, not a single algorithm: define the question and
+                    field boundaries; acquire suitable observations; check and prepare the data; calculate indicators
+                    or run models; compare results with history and ground information; and deliver an interpretable
+                    output to someone who can act. Then repeat that chain as new observations arrive.</p>
+                <p>For a vineyard, that might mean flagging a block whose vegetation or estimated water-use pattern
+                    has changed relative to its recent history, showing when the last usable image was captured, and
+                    directing a grower to scout the area or check a sensor. The field observation can then inform the
+                    next interpretation. The output is useful not because it claims certainty, but because it narrows
+                    the next question and makes its limitations visible.</p>
+                <p>Doing this reliably means recording data sources, dates, processing choices, and model versions;
+                    making missing or poor-quality observations visible; and being able to rerun the same analysis.
+                    It also means managing computation and cost when one field becomes many. These are less glamorous
+                    than a new model, but they determine whether an insight survives beyond a demonstration.</p>
+
+                <h2 class="h4 mt-5">What changes in the AI age?</h2>
+                <p>AI can help recognize patterns in large imagery archives, combine different kinds of data, and
+                    make complex outputs easier to explore. It can also help teams experiment with models and
+                    summarize results for different audiences. Those possibilities are exciting, but a more capable
+                    model does not remove the need for a dependable pipeline.</p>
+                <p>Models can inherit biases from their training data, perform differently in a new region or season,
+                    and present confident-looking results when inputs are incomplete. An AI-ready workflow should
+                    therefore keep inputs and model versions traceable, evaluate performance against local
+                    observations, expose uncertainty, and leave consequential decisions with people. It should make
+                    it possible to replace or improve a model without losing track of how an earlier result was
+                    produced. This is a direction for workflow design, not a claim that AI can automatically
+                    diagnose every field.</p>
+
+                <h2 class="h4 mt-5">From oak trees to vines: why we built with SWEEP</h2>
+                <p>At Dotmote Labs, our work has taken us from oak trees to vines, across very different questions
+                    about plants and their environments. The settings differ, but the recurring challenge is
+                    familiar: connect observations, analysis, and human decisions in a way that can be repeated.
+                    SWEEP grew from that need for practical, scalable computation. Our
+                    <a href="https://doi.org/10.1145/3368235.3368839" target="_blank" rel="noopener">2019 paper on
+                        SWEEP</a> described scalable serverless workflows; years later, workflow orchestration
+                    remains central to how we approach environmental data.</p>
+                <p>SWEEP is a cloud-agnostic workflow execution platform. Instead of handling each processing step
+                    as an isolated manual job, teams can organize tasks into workflows and run them across cloud
+                    infrastructure. It is not a substitute for sound agronomy, validated models, or quality control;
+                    it is a way to make the computational work behind those things more repeatable and manageable.</p>
+                <p>In our <a href="terraview-et-intelligence.html">TerraView vineyard workflow</a>, SWEEP helps
+                    orchestrate Sentinel-2 imagery and machine-learning analysis for water-related vineyard
+                    intelligence. The practical opportunity is to compare patterns across blocks and over time,
+                    helping growers decide where to look more closely. Those indicators still need field context
+                    before they become management decisions.</p>
+                <p>Beyond agriculture, a <a href="sweep-heat-dome-analysis.html">forest heat-dome study</a> used
+                    SWEEP to help download and prepare nine years of Planet imagery for analysis across 120 plots.
+                    That is a different setting and a research outcome, not proof of agricultural performance. It
+                    does show why a repeatable workflow matters: a consistent record across sites and seasons lets
+                    researchers ask questions that a single image cannot answer.</p>
+
+                <h2 class="h4 mt-5">The next useful question</h2>
+                <p>The future of satellite-enabled agriculture will not be decided by imagery or AI alone. It will
+                    depend on whether we can build workflows that are transparent, maintainable, and grounded in
+                    real field decisions. Stability is not a promise that every image or prediction is perfect; it
+                    is the discipline of knowing what ran, what failed, what the evidence can support, and when a
+                    person needs to take a closer look.</p>
+                <p>From forests to vineyards, that is the work we are pursuing with SWEEP: turning the abundance of
+                    observations and research into a repeatable path toward actionable results.</p>
+                <p><a class="btn btn-primary" href="../sweep.html">Explore SWEEP</a></p>
+
+                <div class="border-top border-bottom py-5 my-8">
+                    <small class="d-block text-muted text-uppercase">Written by</small>
+                    <h2 class="h5 font-weight-medium mb-0">Aji John</h2>
+                    <p class="mb-0">CEO @ Dotmote Labs</p>
+                </div>
+
+                <div class="w-lg-80 text-center mx-lg-auto">
+                    <a href="../blog.html" style="text-decoration:underline; text-decoration-color: black">
+                        <p>Back to all articles</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer-nav></footer-nav>
+</body>
+
+</html>
